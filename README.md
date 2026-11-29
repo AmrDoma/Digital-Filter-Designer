@@ -14,6 +14,7 @@ Design a custom digital filter via zeros-poles placement on the z-plane, and app
 
 ## Preview GIF
 
+![Animated Demo](./docs/preview.gif)
 
 ## Main Technologies Used
 
@@ -21,7 +22,7 @@ Design a custom digital filter via zeros-poles placement on the z-plane, and app
 - PyQT5
 - pyqtgraph
 - Matplotlib
-- Pymouse
+- Pynput
 
 ## Team Members
 
